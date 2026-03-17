@@ -1,0 +1,4 @@
+claude-proxy
+*.exe
+*.test
+.DS_Store
